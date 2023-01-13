@@ -8,8 +8,10 @@
 - 🌱 &nbsp; Learning more about AI and Web Development
 
 <a href="https://github.com/samyaksand">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=samyaksand&theme=buefy&show_icons=true&include_all_commits=true&count_private=true" /> 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samyaksand&theme=buefy&layout=compact" />
+<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=samyaksand&theme=buefy&show_icons=true&include_all_commits=true&count_private=true" /> 
+ 
+ <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=samyaksand&theme=buefy&layout=compact" />
+<img align="right" alt="GIF" src="https://user-images.githubusercontent.com/62803746/212345709-78095644-dbdb-4732-8a80-e8d57545449d.png" width="160" height="172" />
 </a>
 
 <br/>
