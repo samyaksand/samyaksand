@@ -4,9 +4,10 @@
 
 <h3> 👨🏻‍💻 &nbsp;About Me </h3>
 
-- 🎓 &nbsp; Studying Computer Science & Engineering at National Institute of Technology Karnataka.
-- 🌱 &nbsp; Learning more about Cybersecurity and Web Development
+![](https://komarev.com/ghpvc/?username=samyaksand)
 
+- 🎓 &nbsp; Studying Computer Science & Engineering at National Institute of Technology Karnataka.
+- 🌱 &nbsp; Learning more about Cybersecurity and Web Development<br><br>
 <a href="https://github.com/samyaksand">
 <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=samyaksand&theme=buefy&show_icons=true&include_all_commits=true&count_private=true" /> 
  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=samyaksand&theme=buefy&layout=compact" />
