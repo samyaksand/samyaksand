@@ -12,9 +12,17 @@
 - 🎓 &nbsp; Studying Computer Science & Engineering at National Institute of Technology Karnataka.
 - 🌱 &nbsp; Learning more about Cybersecurity and Web Development<br><br>
 <a href="https://github.com/samyaksand">
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=samyaksand&theme=buefy&show_icons=true&include_all_commits=true&count_private=true" /> 
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=samyaksand&theme=buefy&layout=compact" />
+
+
+## GitHub Profile Summary
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=samyaksand&theme=github_dark) 
+
+
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=samyaksand&theme=github_dark)
+<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=samyaksand&theme=dark&layout=compact" />
 </a>
 
-![Trophies](https://github-readme-streak-stats.herokuapp.com/?user=samyaksand&)
-<br/>
+## GitHub Activity Graph
+![GitHub Activity Graph - Custom Date Range](https://github-readme-streak-stats.herokuapp.com/?user=samyaksand&theme=dark&hide_border=true&background=22272e&stroke=FFFFFF&ring=2cbe4e&fire=2cbe4e&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=9e9e9e&custom_title=GitHub%20Activity%20Graph&from=2019-01-01&to=2023-03-29)
+
+
