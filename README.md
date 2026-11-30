@@ -21,9 +21,8 @@
 
 <p align="center">
   <a href="#-whoami">whoami</a> ·
-  <a href="#-systems-ive-built">systems</a> ·
-  <a href="#%EF%B8%8F-stack">stack</a> ·
-  <a href="#-achievements">achievements</a>
+  <a href="#-research--projects">research & projects</a> ·
+  <a href="#%EF%B8%8F-stack">stack</a>
 </p>
 
 ---
@@ -45,8 +44,8 @@ samyaksand@inference:~$ cat now.txt
 
 samyaksand@inference:~$ ls ~/experience
 agentic-ai/   # delivering agents from discovery to working deployment
-ios/          # 2 yrs in production · Swift/SwiftUI · MVVM · HealthKit · MoEngage SDK · AWS
-cloud/        # AWS Lambda, PostgreSQL, Redis
+ios/          # 2 yrs in production · Swift/SwiftUI · MVVM · HealthKit · AppleKit · MoEngage SDK · AWS
+cloud/        # AWS (Lambda, S3, Glue, Cognito), PostgreSQL, Redis
 
 samyaksand@inference:~$ cat publications.bib
 [published]   Springer · Journal of Grid Computing (2025)
@@ -57,7 +56,7 @@ samyaksand@inference:~$ cat publications.bib
 
 ---
 
-## 🧪 Systems I've built
+## 🧪 Research & Projects
 <sub>Click any project to expand the architecture and results ▸</sub>
 
 <details>
@@ -69,7 +68,7 @@ samyaksand@inference:~$ cat research/learned-scheduler/README.md
 cat: Permission denied (double-blind review in progress 🔒)
 
 samyaksand@inference:~$ git log --oneline -1 research/learned-scheduler
-a1b2c3d  ML predicts job runtimes; scheduler beats classic policies on real workloads
+a1b2c3d  learned scheduler beats 6 classic policies on 5 real HPC traces (up to −28.1% wait)
 
 samyaksand@inference:~$ echo $ETA
 details unlock after the review decision
@@ -208,20 +207,3 @@ Azure LLM trace (19,366 requests)
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 </p>
-
----
-
-## 🏆 Achievements
-
-```console
-samyaksand@inference:~$ cat achievements.log
-[✓] LeetCode Knight          2,010 · top 2.5% · rank 42 in contest 468
-[✓] CodeChef                 global rank 54 · DSA 2,071
-[✓] Google Hash Code 2021    top 5% of 128,410
-[✓] Hacktoberfest 2021       7 merged PRs
-
-samyaksand@inference:~$ echo $MOTTO
-"I enjoy chasing interesting problems and seeing where they lead."
-```
-
-<p align="center"><sub>⭐ If something here made you curious, open an issue on any repo. I like talking shop.</sub></p>
