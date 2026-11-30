@@ -104,7 +104,7 @@ Azure LLM trace (19,366 requests)
 </details>
 
 <details>
-<summary><b>💧 AquaOps</b> · event-driven, multi-objective water allocation under disruptions</summary>  · <a href="https://aquaops.samyaksand.com/">live ↗</a></summary>
+<summary><b>💧 AquaOps</b> · event-driven, multi-objective water allocation under disruptions · <a href="https://aquaops.samyaksand.com/">live ↗</a></summary>
 <br>
 
 ```text
